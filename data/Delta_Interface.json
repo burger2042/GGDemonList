@@ -8,5 +8,11 @@
     "percentToQualify": "47",
     "password": "Free To Copy",
     "records": [
+        {
+            "user": "Adefyond",
+            "link": "https://www.youtube.com/watch?v=SaiZQRwqdLM",
+            "percent": 100,
+            "hz": 1
+        },
     ]
 }
