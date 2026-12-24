@@ -1,0 +1,18 @@
+{
+    "id": ,
+    "name": "moment",
+    "author": "Lexycat",
+    "creators": ["Lexycat","icedcave","Stormfly"],
+    "verifier": "burger2042",
+    "verification": "https://youtu.be/GHuyW3Jr7Lk?si=ThXgQZsZyvceF4IS",
+    "percentToQualify": "51",
+    "password": "",
+    "records": [
+        {
+            "user": "Ice_Banana",
+            "link": "https://youtu.be/GHuyW3Jr7Lk?si=ThXgQZsZyvceF4IS",
+            "percent": 100,
+            "hz": 280
+        }
+    ]
+}
