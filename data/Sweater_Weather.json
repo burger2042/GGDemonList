@@ -25,6 +25,12 @@
             "link": "https://www.youtube.com/watch?v=kXiHgdGpCRI",
             "percent": 100,
             "hz": 120
+        },
+        {
+            "user": "Swap",
+            "link": "https://www.youtube.com/watch?v=0u9mdqDQ3_w",
+            "percent": 100,
+            "hz": 1
         }
     ]
 }
