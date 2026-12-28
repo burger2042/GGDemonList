@@ -8,5 +8,11 @@
     "percentToQualify": "56",
     "password": "",
     "records": [
+        {
+            "user": "pizza_chaser",
+            "link": "https://youtu.be/VrEDxXuz9JE?si=Ft4Q7hBG2PXvXnUA",
+            "percent": 100,
+            "hz": 240
+        }
     ]
 }
