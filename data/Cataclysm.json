@@ -31,6 +31,12 @@
             "link": "https://www.youtube.com/watch?v=AYNlWDigkns",
             "percent": 100,
             "hz": 180
+        },
+        {
+            "user": "pizza_chaser",
+            "link": "https://youtu.be/xQfUX4_bZX8?si=YeE0pJtZNlv3vs8W",
+            "percent": 100,
+            "hz": 240
         }
     ]
 }
