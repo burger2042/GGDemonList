@@ -3,16 +3,16 @@
     "name": "Auditory Breaker",
     "author": "LazerBlitz",
     "creators": ["LazerBlits","Manix648","Cyclic"],
-    "verifier": "Unknown",
-    "verification": "https://www.youtube.com/watch?v=My5e5q_o-6E",
+    "verifier": "pizza_chaser",
+    "verification": "https://youtu.be/VrEDxXuz9JE?si=Ft4Q7hBG2PXvXnUA",
     "percentToQualify": "56",
     "password": "",
     "records": [
         {
-            "user": "pizza_chaser",
-            "link": "https://youtu.be/VrEDxXuz9JE?si=Ft4Q7hBG2PXvXnUA",
+            "user": "Unknown",
+            "link": "https://www.youtube.com/watch?v=My5e5q_o-6E",
             "percent": 100,
-            "hz": 240
+            "hz": 2
         }
     ]
 }
