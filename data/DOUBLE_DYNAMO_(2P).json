@@ -3,10 +3,16 @@
     "name": "DOUBLE DYNAMO (2P)",
     "author": "spark",
     "creators": ["spark"],
-    "verifier": ["Directormono","Ice_Banana"],
+    "verifier": "Directormono",
     "verification": "https://www.youtube.com/watch?v=3xHok4LFq2s",
     "percentToQualify": "48",
     "password": "",
     "records": [
+        {
+            "user": "Ice_Banana",
+            "link": "https://www.youtube.com/watch?v=3xHok4LFq2s",
+            "percent": 100,
+            "hz": 1
+        }
     ]
 }
